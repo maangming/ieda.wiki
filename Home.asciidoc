@@ -1,0 +1,2 @@
+Welcome to the ieda wiki!
+idea的使用及配置!
